@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(git:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(cp -r temp-scaffold/* .)",
+      "Bash(ls temp-scaffold/.*)",
+      "Bash(cp -r temp-scaffold/node_modules .)",
+      "Bash(cp -r temp-scaffold/src/* src/)",
+      "Bash(cp -r temp-scaffold/src .)",
+      "Bash(cp -r temp-scaffold/public/* public/)",
+      "Bash(cp -r temp-scaffold/public .)",
+      "Bash(npm run:*)",
+      "Bash(node -e ':*)",
+      "Bash(npx tsx:*)",
+      "Bash(npx:*)",
+      "Bash(curl -s http://localhost:3000)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
